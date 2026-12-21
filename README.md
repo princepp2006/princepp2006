@@ -1,33 +1,44 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Prince Patel, B.Tech Biotechnology, VIT-AP">
+  <img src="./banner.svg" width="100%" alt="Prince Patel, Biotechnology and Computational Biology">
 </p>
 
 <p align="center">
-  <a href="mailto:prince.pp2006@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/princepp2006"><img src="https://img.shields.io/badge/GitHub-princepp2006-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="mailto:prince.pp2006@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/princepp2006?tab=repositories"><img src="https://img.shields.io/badge/Projects-View_repositories-334155?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </p>
 
-## 🧬 About me
+## About
 
-I'm a B.Tech Biotechnology undergraduate at **VIT-AP**, building a technical foundation in Python and C. My focus is computational biology, bioinformatics and data-driven life sciences.
+I'm a B.Tech Biotechnology undergraduate at **VIT-AP**, building the programming skills to work on biological data.
 
-## 🛠️ Tools
+```python
+prince = {
+    "field": "Biotechnology",
+    "building_with": ["Python", "C"],
+    "focus": ["Computational Biology", "Bioinformatics", "Data-driven Life Sciences"],
+}
+```
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Toolkit
 
-## 📂 Featured repository
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-[**C-basic-program**](https://github.com/princepp2006/C-basic-program): my practice programs in C
+## Featured work
 
-## 🎯 Current goals
+| Project | What it is | Language |
+|---|---|---|
+| [C-basic-program](https://github.com/princepp2006/C-basic-program) | Practice programs covering C fundamentals | C |
 
-- [ ] Strengthen programming fundamentals
-- [ ] Learn Biopython
-- [ ] Build my first bioinformatics project
-- [ ] Commit code regularly
+## Roadmap
 
-## 🤝 Let's connect
+| Stage | Goal |
+|---|---|
+| Now | Strengthen Python and C fundamentals |
+| Next | Learn Biopython and sequence analysis |
+| Then | Publish my first bioinformatics project |
 
-Interested in biotechnology or bioinformatics? [Send me an email](mailto:prince.pp2006@gmail.com).
+---
+
+<p align="center">Open to learning and collaborating in biotechnology and bioinformatics.</p>
