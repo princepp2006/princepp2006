@@ -52,7 +52,7 @@
 |---|---|---|
 | [C-basic-program](https://github.com/princepp2006/C-basic-program) | Practice programs in C | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) |
 
-<p align="center"><code>5'- LEARN · CODE · DISCOVER -3'</code></p>
+<p align="center"><code>LEARN · CODE · DISCOVER </code></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:10b981,100:064e3b&height=140&section=footer&animation=twinkling" width="100%" alt="">
