@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Prince Patel, Biotechnology and Computational Biology">
+  <style>
+    text { font-family: Segoe UI, Helvetica, Arial, sans-serif; }
+    .p { animation: up 3s ease-in-out infinite alternate; animation-delay: inherit; }
+    .q { animation: up 3s ease-in-out infinite alternate-reverse; animation-delay: inherit; }
+    .r { animation: flip 3s ease-in-out infinite alternate; animation-delay: inherit; }
+    @keyframes up { from { transform: translateY(-70px); } to { transform: translateY(70px); } }
+    @keyframes flip { from { transform: scaleY(1); } to { transform: scaleY(-1); } }
+    @media (prefers-reduced-motion: reduce) { .p, .q, .r { animation: none; } .p { transform: translateY(-50px); } .q { transform: translateY(50px); } .r { transform: scaleY(.7); } }
+  </style>
+  <defs>
+    <g id="b">
+      <line class="r" y1="-70" y2="70" stroke="#475569" stroke-width="3"/>
+      <circle class="p" r="9" fill="#2dd4bf"/>
+      <circle class="q" r="9" fill="#a78bfa"/>
+    </g>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="#0f1b2d"/>
+  <text x="70" y="135" font-size="64" font-weight="700" fill="#f8fafc">Prince Patel</text>
+  <text x="72" y="183" font-size="25" fill="#cbd5e1">Biotechnology × Computational Biology</text>
+  <text x="72" y="222" font-size="19" fill="#2dd4bf">B.Tech undergraduate, VIT-AP</text>
+  <g transform="translate(0 160)">
+    <use href="#b" x="690" style="animation-delay:0s"/>
+    <use href="#b" x="725" style="animation-delay:-.4s"/>
+    <use href="#b" x="760" style="animation-delay:-.8s"/>
+    <use href="#b" x="795" style="animation-delay:-1.2s"/>
+    <use href="#b" x="830" style="animation-delay:-1.6s"/>
+    <use href="#b" x="865" style="animation-delay:-2s"/>
+    <use href="#b" x="900" style="animation-delay:-2.4s"/>
+    <use href="#b" x="935" style="animation-delay:-2.8s"/>
+    <use href="#b" x="970" style="animation-delay:-3.2s"/>
+    <use href="#b" x="1005" style="animation-delay:-3.6s"/>
+    <use href="#b" x="1040" style="animation-delay:-4s"/>
+    <use href="#b" x="1075" style="animation-delay:-4.4s"/>
+    <use href="#b" x="1110" style="animation-delay:-4.8s"/>
+  </g>
+</svg>
